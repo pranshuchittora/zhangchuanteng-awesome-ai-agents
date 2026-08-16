@@ -164,6 +164,7 @@
 - [LangSmith](https://smith.langchain.com/) - LLM 应用监控
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI 可观测性
 - [Braintrust](https://www.braintrustdata.com/) - AI 评估平台
+- [Agent QA](https://github.com/vostride/agent-qa) - 用自然语言编写 Web 与移动端测试的 Agentic QA CLI，支持 MCP 接入
 
 ---
 
